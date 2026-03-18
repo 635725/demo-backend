@@ -1,0 +1,14 @@
+# Maven
+target/
+
+# Logs
+*.log
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets / keys
+*.pem
+*.key
